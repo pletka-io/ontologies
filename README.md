@@ -27,7 +27,7 @@ closure (an extension brings in the base it requires) and writes `pletka.sum`.
 require:
   - {module: github.com/pletka-io/ontologies/crm, version: 7.1.3}
   - {module: github.com/pletka-io/ontologies/crmsci, version: "2.0"}
-  - {module: github.com/pletka-io/ontologies/namespaces, version: "3"}
+  - {module: github.com/pletka-io/ontologies/namespaces, version: "4"}
   - {module: github.com/pletka-io/ontologies/defaults, version: "1.3"}
 ```
 
@@ -80,7 +80,7 @@ binding. `defaults/` declares the W3C basics (`dc`, `dcterms`, `owl`, `rdf`,
 | `knora-base` | 60 | `http://www.knora.org/ontology/knora-base#` |
 | `dsm` (Knora standard models, flat) | 3 | `http://www.knora.org/ontology/standard-models#` |
 | `defaults` (W3C basics) | 1.0, 1.3 | `https://pletka.io/ontologies/defaults/` |
-| `namespaces` (prefix table; registry from 3) | 1, 2, 3 | |
+| `namespaces` (prefix table; registry from 3) | 1, 2, 3, 4 | |
 
 ## Earlier bytes of a version
 

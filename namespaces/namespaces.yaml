@@ -2,7 +2,10 @@ schema_version: 2
 bindings:
   - {module: github.com/pletka-io/ontologies/aaao, namespace: https://ontology.swissartresearch.net/aaao/, prefix: aaao}
   - {module: github.com/pletka-io/ontologies/admo, namespace: https://ontology.swissartresearch.net/admo/, prefix: admo}
+  - {namespace: http://www.w3.org/ns/adms#, prefix: adms}
+  - {namespace: https://www.w3.org/ns/activitystreams#, prefix: as}
   - {namespace: http://purl.org/ontology/bibo/, prefix: bibo}
+  - {namespace: http://creativecommons.org/ns#, prefix: cc}
   - {module: github.com/pletka-io/ontologies/cpro, namespace: https://ontology.swissartresearch.net/cpro/, prefix: cpro}
   - {aliases: [http://erlangen-crm.org/current/], module: github.com/pletka-io/ontologies/crm, namespace: http://www.cidoc-crm.org/cidoc-crm/, prefix: crm}
   - {module: github.com/pletka-io/ontologies/crmaaa, namespace: https://takin.solutions/ontologies/crmaaa/, prefix: crmaaa}
@@ -17,10 +20,15 @@ bindings:
   - {module: github.com/pletka-io/ontologies/crmtex, namespace: http://www.cidoc-crm.org/extensions/crmtex/, prefix: crmtex}
   - {module: github.com/pletka-io/ontologies/cto, namespace: https://nfdi4culture.de/ontology/, prefix: cto}
   - {module: github.com/pletka-io/ontologies/defaults, namespace: http://purl.org/dc/elements/1.1/, prefix: dc}
+  - {namespace: http://www.w3.org/ns/dcat#, prefix: dcat}
+  - {namespace: http://purl.org/dc/dcmitype/, prefix: dcmitype}
   - {module: github.com/pletka-io/ontologies/defaults, namespace: http://purl.org/dc/terms/, prefix: dcterms}
   - {module: github.com/pletka-io/ontologies/defaults, namespace: https://pletka.io/ontologies/defaults/, prefix: defaults}
   - {module: github.com/pletka-io/ontologies/dln, namespace: https://dlnarratives.eu/ontology#, prefix: dln}
+  - {namespace: http://usefulinc.com/ns/doap#, prefix: doap}
+  - {namespace: http://www.w3.org/ns/dqv#, prefix: dqv}
   - {module: github.com/pletka-io/ontologies/dsm, namespace: http://www.knora.org/ontology/standard-models#, prefix: dsm}
+  - {namespace: http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#, prefix: ebucore}
   - {namespace: http://edamontology.org/, prefix: edam}
   - {module: github.com/pletka-io/ontologies/edm, namespace: http://www.europeana.eu/schemas/edm/, prefix: edm}
   - {namespace: http://xmlns.com/foaf/0.1/, prefix: foaf}
@@ -34,20 +42,30 @@ bindings:
   - {module: github.com/pletka-io/ontologies/lrmoo, namespace: http://iflastandards.info/ns/lrm/lrmoo/, prefix: lrmoo}
   - {module: github.com/pletka-io/ontologies/mahero, namespace: https://takin.solutions/ontologies/mahero/, prefix: mahero}
   - {hints: [nfdi], module: github.com/pletka-io/ontologies/nfdicore, namespace: https://nfdi.fiz-karlsruhe.de/ontology/, prefix: nfdicore}
+  - {namespace: http://www.w3.org/ns/oa#, prefix: oa}
   - {namespace: http://purl.obolibrary.org/obo/, prefix: obo}
+  - {namespace: http://www.geneontology.org/formats/oboInOwl#, prefix: oboInOwl}
+  - {namespace: http://www.w3.org/ns/odrl/2/, prefix: odrl}
+  - {namespace: http://www.openarchives.org/ore/terms/, prefix: ore}
+  - {namespace: http://www.w3.org/ns/org#, prefix: org}
   - {module: github.com/pletka-io/ontologies/defaults, namespace: http://www.w3.org/2002/07/owl#, prefix: owl}
   - {aliases: [https://w3id.org/pwro/], module: github.com/pletka-io/ontologies/pwro, namespace: https://ontology.swissartresearch.net/pwro/, prefix: pwro}
+  - {namespace: http://rdvocab.info/ElementsGr2/, prefix: rdaGr2}
   - {module: github.com/pletka-io/ontologies/defaults, namespace: http://www.w3.org/1999/02/22-rdf-syntax-ns#, prefix: rdf}
   - {module: github.com/pletka-io/ontologies/defaults, namespace: http://www.w3.org/2000/01/rdf-schema#, prefix: rdfs}
   - {module: github.com/pletka-io/ontologies/rdo, namespace: http://ontologies.mpiwg-berlin.mpg.de/rdo/, prefix: rdo}
   - {module: github.com/pletka-io/ontologies/sari, namespace: http://w3id.org/sari#, prefix: sari}
   - {aliases: [http://schema.org/], hints: [schemaorg, sdo], namespace: https://schema.org/, prefix: schema}
+  - {namespace: https://w3id.org/okn/o/sd#, prefix: sd}
   - {module: github.com/pletka-io/ontologies/sdh, namespace: https://sdhss.org/ontology/core/1.0/, prefix: sdh}
   - {module: github.com/pletka-io/ontologies/sdhso, namespace: https://sdhss.org/ontology/social-life/1.0/, prefix: sdhso}
   - {module: github.com/pletka-io/ontologies/sdo, namespace: https://nfdi4culture.de/ontology/schema-extension#, prefix: sdoe}
   - {module: github.com/pletka-io/ontologies/defaults, namespace: http://www.w3.org/2004/02/skos/core#, prefix: skos}
   - {module: github.com/pletka-io/ontologies/so, namespace: https://r11.eu/ns/similarity/, prefix: so}
   - {module: github.com/pletka-io/ontologies/spec, namespace: https://r11.eu/ns/spec/, prefix: spec}
+  - {namespace: http://rdfs.org/sioc/services#, prefix: svcs}
   - {namespace: http://www.ebi.ac.uk/swo/, prefix: swo}
   - {namespace: http://purl.org/vocab/vann/, prefix: vann}
+  - {namespace: http://www.w3.org/2006/vcard/ns#, prefix: vcard}
+  - {namespace: http://www.w3.org/2003/01/geo/wgs84_pos#, prefix: wgs84_pos}
   - {module: github.com/pletka-io/ontologies/defaults, namespace: http://www.w3.org/2001/XMLSchema#, prefix: xsd}
