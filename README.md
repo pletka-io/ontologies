@@ -27,12 +27,17 @@ closure (an extension brings in the base it requires) and writes `pletka.sum`.
 require:
   - {module: github.com/pletka-io/ontologies/crm, version: 7.1.3}
   - {module: github.com/pletka-io/ontologies/crmsci, version: "2.0"}
-  - {module: github.com/pletka-io/ontologies/namespaces, version: "2"}
+  - {module: github.com/pletka-io/ontologies/namespaces, version: "3"}
   - {module: github.com/pletka-io/ontologies/defaults, version: "1.3"}
 ```
 
-`namespaces/` is the prefix table (prefix, namespace, aliases), itself a
-module. `defaults/` declares the W3C basics (`dc`, `dcterms`, `owl`, `rdf`,
+`namespaces/` is the prefix table, itself a module. From version 3 it is
+the vocabulary registry: one binding per prefix, the module that publishes
+it, the address per module version where one differs (crmsci 1.2.6,
+crmarchaeo 1.4.1), aliases that are read but never written, and hints, the
+prefixes found in the wild that import rewrites (`sdo` and `schemaorg` to
+`schema`, `nfdi` to `nfdicore`). A module's `ontology.yaml` agrees with its
+binding. `defaults/` declares the W3C basics (`dc`, `dcterms`, `owl`, `rdf`,
 `rdfs`, `skos`, `xsd`).
 
 ## Modules
@@ -75,7 +80,7 @@ module. `defaults/` declares the W3C basics (`dc`, `dcterms`, `owl`, `rdf`,
 | `knora-base` | 60 | `http://www.knora.org/ontology/knora-base#` |
 | `dsm` (Knora standard models, flat) | 3 | `http://www.knora.org/ontology/standard-models#` |
 | `defaults` (W3C basics) | 1.0, 1.3 | `https://pletka.io/ontologies/defaults/` |
-| `namespaces` (prefix table) | 1, 2 | |
+| `namespaces` (prefix table; registry from 3) | 1, 2, 3 | |
 
 ## Earlier bytes of a version
 
@@ -96,3 +101,11 @@ it by commit id (a 40-hex selector instead of a version):
 The RDF under each `src/` is the publisher's and keeps the publisher's
 licence. This repository adds the `ontology.yaml` metadata and the
 namespace table.
+
+## Published sums
+
+`sums.txt` lists every tagged version, and every earlier byte state above,
+with its commit and content hash (`<module> <version or commit> <commit>
+h1:<hash>`). `pletka mod get`, `download` and `tidy` compare a new
+`pletka.sum` line with it, so a version means the same bytes in every
+project. Once this repository has outside users, a line never changes.
