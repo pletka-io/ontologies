@@ -4,7 +4,7 @@ ontology:
   kind: extension
   namespace: https://dlnarratives.eu/ontology#
   prefix: dln
-  prefixes: [dln]
+  prefixes: [dln, dlngeo, dlninf]
   title: DLNarratives
 require:
   - {module: github.com/pletka-io/ontologies/crm, version: 7.1.3}
