@@ -7,6 +7,7 @@ github.com/pletka-io/ontologies/crm 7.1.3 79f942ec90e07c8477d75415e4c9e7b3580554
 github.com/pletka-io/ontologies/crmaaa 1.5.4 bb9e1df0be5f72a14b5771d9a7f4dc65d9b0c3d4 h1:mOYyZRvARq2AsDyUtj8TfDt5Xddj9wdhAHVbLVfgT6U=
 github.com/pletka-io/ontologies/crmarchaeo 1.4.1 0bd727491b8d53e2181d8b6ccfb3a4a67b2d42bc h1:Vz49Yi8aTtdXQmp6h0RfFQM4ZFc9b0VhMSEu4VcoMKU=
 github.com/pletka-io/ontologies/crmarchaeo 2.1.1 2e65dc3bfaa1286442c95ab7bdfdd441d075bbd3 h1:cf+qI62Cli0EaFL4+G4odrleL7wo0F0zNTPnZkCSdgg=
+github.com/pletka-io/ontologies/crmarchaeo 2.1.1-crm7 6591d57098ba57860ad1aa82b1d2d28083864d3b h1:OGvonPaxApSWxrzH23nI0RVtscTOiJdCLClk1QUPjh4=
 github.com/pletka-io/ontologies/crmdig 3.2.1 c6ddbf1e5ba4c8926b186e45305eecdd6ec4dce8 h1:HGNVRFRWLX0pDEJsaip4AKt88JDanLIp6u0WZGFuaG8=
 github.com/pletka-io/ontologies/crmdig 3.2.1-crm7 831f92a70b5fed80c69fe678037590a101fa5005 h1:elcGphl5m29A/aKyU5KRci5f6mqca0EJL63R8R8Plpc=
 github.com/pletka-io/ontologies/crmgeo 1.2.1 d183e10d11a7fef68ff5dba2f6791038eb1a3e33 h1:INLenLITlCWalcyFEkucz1mZbE29qq/j9ldUUkPw0ZM=
