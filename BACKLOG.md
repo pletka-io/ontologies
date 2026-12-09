@@ -19,23 +19,29 @@ Last swept: 2026-12-09.
 
 ## Now
 
-- `[ ]` **Rebuild the other OntoME modules with the tool.** Seven more modules
-  come from OntoME exports: `aaao`, `admo`, `cpro`, `globo`, `mahero`, `pwro`
-  and `crmaaa`. They were imported by hand from the older export format and
-  may carry the same defects as the old SDHSS files: terms of two OntoME
-  namespaces merged under one IRI, bare-code references that match nothing,
-  labels that disagree with their IRIs. First compare each against its
-  current OntoME export. Then extend `tools/ontome_sdh.py` into a general
-  `tools/ontome.py`, configured per module (OntoME namespace id, our
-  namespace, IRI form), and rebuild the ones that differ. Keep the IRIs
-  projects already use; check them on a project that uses the module before
-  publishing. _→ `CLAUDE.md` "SDHSS: rebuilding from OntoME"._
+- `[ ]` **A general OntoME tool for new upstream versions.** The audit below
+  found nothing to repair, but newer OntoME versions exist (aaao 2.3.2 is
+  OntoME 430). Generalise `tools/ontome_sdh.py` into `tools/ontome.py`,
+  configured per module: OntoME namespace id, our namespace, and whether the
+  module keeps inverse properties. aaao, crmaaa, cpro, globo, pwro and
+  mahero keep them (`ZP1i_…`) and projects may use them; SDHSS drops them.
+  A rebuild of a published version must reproduce its terms, which
+  `tools/ontome_audit.py` checks. _→ `CLAUDE.md` "SDHSS: rebuilding from
+  OntoME"._
 
-- `[ ]` **aaao: the source says 2.0, the module is 2.2.** `aaao/src` states
-  "Art and Architectural Argumentation Ontology Version 2.0", but the module
-  is published as `aaao 2.2`. Find out which OntoME version the file really
-  is, and say so in the README. Never retag a published version; a
-  correction is a new version. Do this together with the item above.
+- `[ ]` **Say in the README which OntoME snapshot aaao 2.2 and cpro 2.0
+  are.** They are not the OntoME versions their numbers suggest:
+  - `aaao 2.2` is an unnumbered snapshot between OntoME 2.0 (336) and
+    2.3.1 (429). It has ZP130, which 2.3.x dropped, and lacks ZP133 and
+    ZP134. Its ZP87 is "ascribes promisor" (2.3.x: "promissor"). Its header
+    still says "Version 2.0".
+  - `cpro 2.0` is a snapshot between OntoME 2.0 (339) and 2.3 (402). It has
+    CP26–CP30, which OntoME 2.0 lacks, and lacks CP31. CP26 and CP30 have
+    older labels than 2.3.
+  - `mahero 1.0` is an older snapshot of an OntoME namespace with no
+    published version (404); the current one adds C1 and MP4.
+
+  Do not retag. Write it in the README's "Earlier bytes" style.
 
 - `[ ]` **Check every module against crm 7.1.3, not only the ones projects
   flagged.** The `-crm7` versions fixed the extensions that the 63 migrated
@@ -77,9 +83,9 @@ Last swept: 2026-12-09.
 
 - `[-]` **One project on crm 6.2.** One migrated project pins crm 6.2 while
   its extensions are built for crm 7.1.3, which leaves 22
-  `ontology-incompatible` errors. That choice belongs to the project, not
-  this repository. Nothing to do here unless the project stays on 6.2 and
-  needs 6.2-compatible extension versions.
+  `ontology-incompatible` errors. Owner, 2026-12-09: the project stays on
+  crm 6.2 for now; follow up with its team later. Nothing to do here unless
+  they stay on 6.2 for good and need 6.2-compatible extension versions.
 
 ## Done
 
@@ -91,3 +97,10 @@ Last swept: 2026-12-09.
   1.0-ontome, built by `tools/ontome_sdh.py`.
 - `[x]` **`CLAUDE.md`** (2026-12-09): the rules and procedures for fixes and
   new versions.
+- `[x]` **Audit of the other OntoME modules** (2026-12-09,
+  `tools/ontome_audit.py`): aaao, admo, cpro, crmaaa, globo, mahero and pwro
+  have none of the old SDHSS defects (no IRI declared twice, no reference
+  that matches nothing, no label at odds with its IRI). crmaaa 1.5.4
+  (OntoME 303), globo 1.0 (338), pwro 1.0 (337), cpro 2.3 (402) and admo
+  1.0 (400) match their OntoME version exactly. aaao 2.2, cpro 2.0 and
+  mahero 1.0 are in-between snapshots; see "Now".

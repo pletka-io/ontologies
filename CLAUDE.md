@@ -165,5 +165,20 @@ file, so its rebuild is `sdhso 1.0-ontome`. Point `sdhso`'s `require` at
 the new `sdh`. Then test on a project that uses SDHSS terms (RLV, DPT):
 every `sdhso:` term the project uses must still exist.
 
+The tool drops inverse properties because the SDHSS files never had them.
+The other OntoME modules (aaao, crmaaa, cpro, globo, pwro, mahero) keep
+theirs (`ZP1i_…`), and projects may use them. Do not run `ontome_sdh.py` on
+those modules: it would drop terms projects use. See `BACKLOG.md`.
+
+To compare a published module with an OntoME version, run:
+
+```sh
+python3 -I tools/ontome_audit.py . <module>@<tag> <OntoME namespace id> /tmp/ontome
+```
+
+It reports IRIs declared twice with different labels, references into the
+module's namespace that it does not declare, codes only one side has, and
+labels that differ.
+
 sdh 1.2 and sdhso 1.0-ontome were built by an earlier copy of the tool.
 Their files differ from a fresh run only in the header comment.
