@@ -31,6 +31,8 @@ require:
   - {module: github.com/pletka-io/ontologies/defaults, version: "1.3"}
 ```
 
+With crm 7.1.3, use crmsci 2.0: crmsci 1.2.6 requires crm 6.2.
+
 `namespaces/` is the prefix table, itself a module. From version 3 it is
 the vocabulary registry: one binding per prefix, the module that publishes
 it, the address per module version where one differs (crmsci 1.2.6,

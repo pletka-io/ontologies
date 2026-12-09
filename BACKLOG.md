@@ -55,13 +55,13 @@ Last swept: 2026-12-09.
 
 ## Next
 
-- `[?]` **crmsci 1.2.6 or 2.0 in projects.** crmsci 1.2.6's namespace
-  (`http://www.cidoc-crm.org/cidoc-crm/CRMsci/`) lies inside crm's, so with
-  1.2.6 selected, terms the other extensions take from crmsci 2.0 were
-  counted as missing crm terms. The `-crm7` versions of crmarchaeo and
-  crmtex avoid this by requiring crmsci 2.0, but projects still select
-  1.2.6. Decide whether to recommend crmsci 2.0 for every project on crm
-  7.1.3 (and mark 1.2.6 retracted for that use), or to keep both.
+- `[~]` **crmsci 2.0 with crm 7.1.3.** Owner, 2026-12-09: projects on crm 7.1.3
+  use crmsci 2.0. crmsci 1.2.6 requires crm 6.2, and its namespace lies
+  inside crm's. 17 of the 18 projects that selected 1.2.6 move by landing
+  `pletka mod get github.com/pletka-io/ontologies/crmsci@2.0`; tested on
+  copies, no project gets more errors. One project stays on 1.2.6 until its
+  modeller replaces `O13_triggers`, which 2.0 dropped. 1.2.6 is not
+  retracted. Done when the landings are in.
 
 - `[ ]` **Report the SDHSS label defect to OntoME.** In SDHSS Core v1.2
   (OntoME namespace 365), property P56 has only one label, "belongs to",
