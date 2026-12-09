@@ -8,6 +8,7 @@ ontology:
   title: CRMarchaeo
 require:
   - {module: github.com/pletka-io/ontologies/crm, version: 7.1.3}
+  - {module: github.com/pletka-io/ontologies/crmsci, version: "2.0"}
 sources:
   files: [src/CRMarchaeo_v2.1.1.rdf]
   primary: src/CRMarchaeo_v2.1.1.rdf
