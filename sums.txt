@@ -47,6 +47,7 @@ github.com/pletka-io/ontologies/namespaces 1 3c25e95b699871a69b18140926493b71db0
 github.com/pletka-io/ontologies/namespaces 2 4a0baf09de53237835fb3811a489a2cee25912f3 h1:5HEjzQxLCbrE1Kcx71wI9zJXqogccU6rHQxQd8T/kkk=
 github.com/pletka-io/ontologies/namespaces 3 f170e68c36a175373f2dbe37ceec9c9f3df4d261 h1:yp/l+i/KpVpSpCGCGIwKU4+PnVEPLM1OkojZjXCBu3w=
 github.com/pletka-io/ontologies/namespaces 4 7ea871d57ba8f9587f5e9144fa3e55dc2e17c35b h1:w3mHMl4g7dirjsgYMNeFqhOQ3do+0fmLZyd+KF2ejRg=
+github.com/pletka-io/ontologies/namespaces 5 b91feecff2103ffd63235cbeb388a66b41c2632f h1:750SSoOWv1qoukqrvauWj21vuHAKn4MsnVDKOlLn+M0=
 github.com/pletka-io/ontologies/nfdicore 27b4032e7701d7234c24d6378f7bbafc95b3632f 27b4032e7701d7234c24d6378f7bbafc95b3632f h1:aaHbYRDlyF6GT1vAl9Et28Q4L1tljaBYnzJhd6hcLRU=
 github.com/pletka-io/ontologies/nfdicore 3.0.0 06cdbe642f10f4c9d237faa52d207fca885d69ea h1:alX2zQtImLC6OTRLHI1RoGikFHm9WgpOPU7fCBB9HEM=
 github.com/pletka-io/ontologies/nfdicore 7795cedc5a088ad4f899026af5a164616a47c6ea 7795cedc5a088ad4f899026af5a164616a47c6ea h1:Trs0CGmpH9ocFFpY+0iEt6y86mHTrF7w6P4BE6v5kzU=
