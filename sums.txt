@@ -17,6 +17,7 @@ github.com/pletka-io/ontologies/crmsci 2.0 84d649f753f83c095f3bfa3f29e44346ebafb
 github.com/pletka-io/ontologies/crmsurv 1.0.2 a9f9434c28dba63593b9ad9c7a90255c7a161c48 h1:ycf4+ZwlZQIZDZmtzRAuNKlk6xbffCfjlpDpcnsyKBw=
 github.com/pletka-io/ontologies/crmsurv 17ad22da32dd174ea455a596b13ba3fab3d25053 17ad22da32dd174ea455a596b13ba3fab3d25053 h1:NUX4kjkaEEBvlCoasg7sk5LFbZCcarm0E/g8NgLV0yY=
 github.com/pletka-io/ontologies/crmtex 2.0 31acb8d355b431feb54448e4bda3b3205cd4144e h1:1hXYPdLwm5ShPxQWxm/nsaiJFZT+QYOPChsZm8KMSIU=
+github.com/pletka-io/ontologies/crmtex 2.0-crm7 89017780a2ce5425c538aa399c60c038b136bf91 h1:Dw/7qj/8JvRQaTFeGouJyoRyp335yC9Hsqpu8MHkT48=
 github.com/pletka-io/ontologies/cto 3.0.0 e2512a51d349366561cff62819f4f2a84bbfc75e h1:MU9/nVN+0Umgob9Ff2W1NF4HXS8vCN9QjwMJeR2YLcc=
 github.com/pletka-io/ontologies/cto 4a86b0983e3fb55d3697705ee766e366d2484896 4a86b0983e3fb55d3697705ee766e366d2484896 h1:+ynwnB6lSr6ef/v1AhjpNZdGkQokyUyDLckYrVlWRUc=
 github.com/pletka-io/ontologies/cto c56b8943e3da1b318a7f52848504208fabb928a6 c56b8943e3da1b318a7f52848504208fabb928a6 h1:S297j9VQUn+K3jy7FkwI8Ar5ynvLmWO/E6zClfNAhmo=
