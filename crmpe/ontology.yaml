@@ -9,5 +9,5 @@ ontology:
 require:
   - {module: github.com/pletka-io/ontologies/crm, version: 7.1.3}
 sources:
-  files: [src/CRMpe_v3.1.3.xml]
-  primary: src/CRMpe_v3.1.3.xml
+  files: [src/CRMpe_v3.1.3-crm7.xml]
+  primary: src/CRMpe_v3.1.3-crm7.xml
