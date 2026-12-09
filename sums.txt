@@ -31,6 +31,7 @@ github.com/pletka-io/ontologies/defaults 2262a298434aa495669bd302c54c3793367fd26
 github.com/pletka-io/ontologies/defaults af949c0c2947e89a656722b8822283954e4d559e af949c0c2947e89a656722b8822283954e4d559e h1:lTNWZVhI/qAH25pSc6x8P7ss/z/oMGZOt50Ka9Ccx1o=
 github.com/pletka-io/ontologies/defaults ebe9a2f701f0525ad6ae9412430c9a5508daf043 ebe9a2f701f0525ad6ae9412430c9a5508daf043 h1:6TrcwtO/7h54v2rhh3iY37Zv2nIs16eAvOO0k+Z2VF8=
 github.com/pletka-io/ontologies/dln 2.0 f5a10c3c70bab6802616768e6e6c695535a29dfc h1:FijX2wwB9Ef9qls1pFuJfG5988xGqCyOSsp/E2iAw00=
+github.com/pletka-io/ontologies/dln 2.0-crm7 170ce167dbd3c95a291b2e3d74ae2ccacf51ebc2 h1:VQ0p6ydyOv6mjpoQ/6eHWvGnAunZdJ4j5NbGYKq6/2E=
 github.com/pletka-io/ontologies/dsm 3 35bfe29c921448a44cb7b1f8e0bd1761294face2 h1:CS+S1NsYF1gKEPq1ys8i6/lL1x83gUnNDSX0TKFyJU4=
 github.com/pletka-io/ontologies/edm 1.0-extended 8ef94dcc7fcdc0d74eb476d6fd55581e8de9b98f h1:mANnK2SmkpMIGANduY+MeaTskZOIX9DwTnkbGN1d03M=
 github.com/pletka-io/ontologies/frbroo 2.4 9ab2266ee294cb92989792bc4d4e6189de78ce57 h1:R0AiTUHiJPAzWgb+z+HdUzr0ZmxB2PkWbVkdzip/MBI=
