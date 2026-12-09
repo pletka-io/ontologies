@@ -7,7 +7,7 @@ ontology:
   prefixes: [crminf]
   title: CRMinf
 require:
-  - {module: github.com/pletka-io/ontologies/crm, version: "6.2"}
+  - {module: github.com/pletka-io/ontologies/crm, version: 7.1.3}
 sources:
-  files: [src/CRMinf_v0.7.rdfs]
-  primary: src/CRMinf_v0.7.rdfs
+  files: [src/CRMinf_v0.7-crm7.rdfs]
+  primary: src/CRMinf_v0.7-crm7.rdfs
