@@ -6,6 +6,9 @@ layout, the module paths, the namespace table and `sums.txt`. This file says
 how to change the repository: fixing a module, publishing a new version and
 rebuilding the SDHSS modules from OntoME.
 
+The open work is in `BACKLOG.md`. When you finish an item, change its
+status there in the same commit.
+
 ## Rules
 
 - **Never change a published version.** A version is a tag
