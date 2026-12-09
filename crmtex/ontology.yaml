@@ -8,6 +8,7 @@ ontology:
   title: CRMtex
 require:
   - {module: github.com/pletka-io/ontologies/crm, version: 7.1.3}
+  - {module: github.com/pletka-io/ontologies/crmsci, version: "2.0"}
 sources:
   files: [src/CRMtex_v2.rdf]
   primary: src/CRMtex_v2.rdf
