@@ -58,6 +58,7 @@ github.com/pletka-io/ontologies/rdo 1.0 7756ad9b2f3756436a9b9589f8e22f3790db091d
 github.com/pletka-io/ontologies/rdo 1.0-crm7 f21e0d99aac20b108af88e1cc113a7478943b026 h1:dGg6A3Dy8nF2TAcyrLgmiQvZ9GiuiqujB/Z9exwqVk8=
 github.com/pletka-io/ontologies/sari 1.0 3124e56f8d400372fed777cc9d07c074a4aa3248 h1:9ZtGAy79DwG+7Oeg3aAv//9sWBcbfqtkbrDF0ozm8FA=
 github.com/pletka-io/ontologies/sdh 1.0 06572917743a0b7aae2cc049b8359531eb989afc h1:+uuJ1VEStK9rZ2A7e9Kmno4YiQMhTHHcGWDsAtwO+CI=
+github.com/pletka-io/ontologies/sdh 1.2 e106aea887cee13eacdc81b797fbf1514a4d9fa0 h1:6dSaFzI75JTCY84ux0EIyY0zolPmUkxyJrSIxMuI/d4=
 github.com/pletka-io/ontologies/sdhso 1.0 b6473f9581eae0d994b3e00dfef7025a98c96a85 h1:G/fvJmLiSvm9Djq0GRUC5B5W8JKhaFki912jxnaENbc=
 github.com/pletka-io/ontologies/sdo 0.2 142f44a249d4563ab66c5d0434e9c7625321d1d1 h1:SLr99N6SMlDRou2FXWcZH6QAv1oBf+J3zzucLCNF9Vg=
 github.com/pletka-io/ontologies/sdo 0.4 d8bfb53dce322cfda30b518ca2bd6c0e1a6b0d5e h1:Og/XnqgvHYYVFdwFMCL03ZuxsjniuPzrixSdv6BKeeQ=
