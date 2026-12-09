@@ -29,30 +29,6 @@ Last swept: 2026-12-09.
   `tools/ontome_audit.py` checks. _→ `CLAUDE.md` "SDHSS: rebuilding from
   OntoME"._
 
-- `[ ]` **Say in the README which OntoME snapshot aaao 2.2 and cpro 2.0
-  are.** They are not the OntoME versions their numbers suggest:
-  - `aaao 2.2` is an unnumbered snapshot between OntoME 2.0 (336) and
-    2.3.1 (429). It has ZP130, which 2.3.x dropped, and lacks ZP133 and
-    ZP134. Its ZP87 is "ascribes promisor" (2.3.x: "promissor"). Its header
-    still says "Version 2.0".
-  - `cpro 2.0` is a snapshot between OntoME 2.0 (339) and 2.3 (402). It has
-    CP26–CP30, which OntoME 2.0 lacks, and lacks CP31. CP26 and CP30 have
-    older labels than 2.3.
-  - `mahero 1.0` is an older snapshot of an OntoME namespace with no
-    published version (404); the current one adds C1 and MP4.
-
-  Do not retag. Write it in the README's "Earlier bytes" style.
-
-- `[ ]` **Check every module against crm 7.1.3, not only the ones projects
-  flagged.** The `-crm7` versions fixed the extensions that the 63 migrated
-  projects reported as `ontology-incompatible`. Modules no project combined
-  with crm 7.1.3 were never checked: `frbroo`, `edm`, `la-addons`,
-  `crmsurv`, `crmaaa`, `mahero`, `globo`, `hdt`, `spec`, `so` and others.
-  Make a scratch project per module that requires it with crm 7.1.3, run
-  `pletka check`, and fix what fails by the CRM 7 rules. An extension that
-  requires crm 6.2 on purpose (`frbroo`) stays as it is; write that down
-  here.
-
 ## Next
 
 - `[~]` **crmsci 2.0 with crm 7.1.3.** Owner, 2026-12-09: projects on crm 7.1.3
@@ -97,6 +73,12 @@ Last swept: 2026-12-09.
   1.0-ontome, built by `tools/ontome_sdh.py`.
 - `[x]` **`CLAUDE.md`** (2026-12-09): the rules and procedures for fixes and
   new versions.
+- `[x]` **Every module checked against crm 7.1.3** (2026-12-09): the latest
+  version of each of the 34 modules, in a scratch project with crm 7.1.3,
+  namespaces 5 and defaults 1.3, has 0 errors (control: crmdig 3.2.1 shows
+  its 4). frbroo 2.4 requires crm 6.2 and still checks clean with 7.1.3.
+- `[x]` **README: which OntoME snapshot aaao 2.2, cpro 2.0 and mahero 1.0
+  are** (2026-12-09), section "Modules from OntoME".
 - `[x]` **Audit of the other OntoME modules** (2026-12-09,
   `tools/ontome_audit.py`): aaao, admo, cpro, crmaaa, globo, mahero and pwro
   have none of the old SDHSS defects (no IRI declared twice, no reference

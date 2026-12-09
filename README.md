@@ -104,6 +104,22 @@ it by commit id (a 40-hex selector instead of a version):
 | `nfdicore` | 3.0.0 | `b94e6a2598cb04ee73cdd21f0cbfc58608db823d`, `7795cedc5a088ad4f899026af5a164616a47c6ea`, `b7d11b37a245062a0f9b9943bcba4d9d8db2ac05`, `27b4032e7701d7234c24d6378f7bbafc95b3632f` |
 | `sdo` | 0.4 | `e415fdca7003935506d9b3057ad5cbf76a14922b` (supersedes `ae30c155a7d9a87da8bece57fa4c7771b9a0d05a`, same bytes, prefix `sdo`) |
 
+## Modules from OntoME
+
+Several modules come from [OntoME](https://ontome.net) exports. Each OntoME
+version has a namespace id; `tools/ontome_audit.py` compares a module with
+one. Three modules are not the OntoME version their number suggests: they
+were exported from OntoME's ongoing namespace between two published
+versions.
+
+| Module | OntoME | What it is |
+|---|---|---|
+| `aaao` 2.2 | between 2.0 (336) and 2.3.1 (429) | has ZP130, which 2.3.x dropped; lacks ZP133 and ZP134; ZP87 is "ascribes promisor" (2.3.x: "promissor"); its header says "Version 2.0" |
+| `cpro` 2.0 | between 2.0 (339) and 2.3 (402) | has CP26–CP30, which OntoME 2.0 lacks; lacks CP31; CP26 and CP30 have older labels |
+| `mahero` 1.0 | ongoing (404), no published version | an older state; the current one adds C1 and MP4 |
+| `crmaaa` 1.5.4, `cpro` 2.3, `globo` 1.0, `pwro` 1.0, `admo` 1.0 | 303, 402, 338, 337, 400 | the published version, term for term |
+| `sdh` 1.2, `sdhso` 1.0-ontome | 365, 366 | rebuilt by `tools/ontome_sdh.py` |
+
 ## Licences
 
 The RDF under each `src/` is the publisher's and keeps the publisher's
