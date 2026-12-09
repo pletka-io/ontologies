@@ -25,6 +25,8 @@ bindings:
   - {module: github.com/pletka-io/ontologies/defaults, namespace: http://purl.org/dc/terms/, prefix: dcterms}
   - {module: github.com/pletka-io/ontologies/defaults, namespace: https://pletka.io/ontologies/defaults/, prefix: defaults}
   - {module: github.com/pletka-io/ontologies/dln, namespace: https://dlnarratives.eu/ontology#, prefix: dln}
+  - {module: github.com/pletka-io/ontologies/dln, namespace: https://dlnarratives.eu/crmgeo/, prefix: dlngeo}
+  - {module: github.com/pletka-io/ontologies/dln, namespace: https://dlnarratives.eu/crminf/, prefix: dlninf}
   - {namespace: http://usefulinc.com/ns/doap#, prefix: doap}
   - {namespace: http://www.w3.org/ns/dqv#, prefix: dqv}
   - {module: github.com/pletka-io/ontologies/dsm, namespace: http://www.knora.org/ontology/standard-models#, prefix: dsm}

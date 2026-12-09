@@ -27,7 +27,7 @@ closure (an extension brings in the base it requires) and writes `pletka.sum`.
 require:
   - {module: github.com/pletka-io/ontologies/crm, version: 7.1.3}
   - {module: github.com/pletka-io/ontologies/crmsci, version: "2.0"}
-  - {module: github.com/pletka-io/ontologies/namespaces, version: "4"}
+  - {module: github.com/pletka-io/ontologies/namespaces, version: "5"}
   - {module: github.com/pletka-io/ontologies/defaults, version: "1.3"}
 ```
 
