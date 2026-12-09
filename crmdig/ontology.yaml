@@ -7,7 +7,7 @@ ontology:
   prefixes: [crmdig]
   title: CRMdig
 require:
-  - {module: github.com/pletka-io/ontologies/crm, version: "6.2"}
+  - {module: github.com/pletka-io/ontologies/crm, version: 7.1.3}
 sources:
-  files: [src/CRMdig_v3.2.1.rdfs]
-  primary: src/CRMdig_v3.2.1.rdfs
+  files: [src/CRMdig_v3.2.1-crm7.rdfs]
+  primary: src/CRMdig_v3.2.1-crm7.rdfs
